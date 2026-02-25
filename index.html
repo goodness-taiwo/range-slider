@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Range Sliders</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            
+            <h1>Custom Range Sliders</h1>
+            <p class="subtitle">Interactive controls styled with pure CSS</p>
+        </div>
+
+        <!-- Sliders Grid -->
+        <div class="sliders-grid">
+            
+            <!-- SLIDER 1: Classic Blue -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Volume</h3>
+                    <div class="value-indicator">🔊</div>
+                </div>
+                <input type="range" class="slider slider-blue" min="0" max="100" value="50">
+                <div class="slider-labels">
+                    <span>Min</span>
+                    <span>Mid</span>
+                    <span>Max</span>
+                </div>
+            </div>
+
+            <!-- SLIDER 2: Gradient Pink to Purple -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Brightness</h3>
+                    <div class="value-indicator">💡</div>
+                </div>
+                <input type="range" class="slider slider-gradient" min="0" max="100" value="75">
+                <div class="slider-labels">
+                    <span>Dark</span>
+                    <span>Medium</span>
+                    <span>Bright</span>
+                </div>
+            </div>
+
+            <!-- SLIDER 3: Temperature (Blue to Red) -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Temperature</h3>
+                    <div class="value-indicator">🌡️</div>
+                </div>
+                <input type="range" class="slider slider-temperature" min="0" max="100" value="60">
+                <div class="slider-labels">
+                    <span>Cold</span>
+                    <span>Warm</span>
+                    <span>Hot</span>
+                </div>
+            </div>
+
+            <!-- SLIDER 4: Green Progress -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Progress</h3>
+                    <div class="value-indicator">✅</div>
+                </div>
+                <input type="range" class="slider slider-green" min="0" max="100" value="40">
+                <div class="slider-labels">
+                    <span>Start</span>
+                    <span>Halfway</span>
+                    <span>Done</span>
+                </div>
+            </div>
+
+            <!-- SLIDER 5: Orange/Amber -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Intensity</h3>
+                    <div class="value-indicator">⚡</div>
+                </div>
+                <input type="range" class="slider slider-orange" min="0" max="100" value="80">
+                <div class="slider-labels">
+                    <span>Low</span>
+                    <span>Medium</span>
+                    <span>High</span>
+                </div>
+            </div>
+
+            <!-- SLIDER 6: Purple -->
+            <div class="slider-card">
+                <div class="slider-header">
+                    <h3 class="slider-title">Quality</h3>
+                    <div class="value-indicator">⭐</div>
+                </div>
+                <input type="range" class="slider slider-purple" min="0" max="100" value="90">
+                <div class="slider-labels">
+                    <span>Basic</span>
+                    <span>Good</span>
+                    <span>Premium</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
